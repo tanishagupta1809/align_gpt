@@ -247,6 +247,41 @@ After RLHF:
 - More consistent quality
 - Better alignment with human values
 ```
+## Model Download
+
+Due to GitHub’s file size limitations, the trained model is hosted externally.
+
+### Download Model
+
+👉 https://drive.google.com/file/d/1QBA7LMXP4EsqDHZgdGLr7b5gIvTgsgeH/view?usp=sharing
+
+---
+
+###Setup Instructions
+
+1. Download the model file
+2. Place it in:
+
+```
+models/dpo_model/
+```
+
+3. Ensure structure:
+
+```
+AlignGPT/
+├── models/
+│   └── dpo_model/
+│       └── model.safetensors
+```
+
+---
+
+### Notes
+
+* Do not rename the file
+* Ensure correct folder path before running
+* Required for model inference
 
 ## Files Structure
 
