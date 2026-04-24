@@ -1,0 +1,93 @@
+{
+  "rlhf_pipeline": {
+    "description": "Complete RLHF training pipeline configuration",
+    "steps": [
+      "1. Generate synthetic dataset (optional)",
+      "2. Load/prepare human feedback data",
+      "3. Train reward model on preference pairs",
+      "4. Fine-tune base LLM using DPO or PPO"
+    ]
+  },
+  "data": {
+    "prompts_file": "data/generated_responses.json",
+    "feedback_file": "data/human_feedback.csv",
+    "use_real_feedback": true,
+    "real_feedback_source": "stanfordnlp/SHP",
+    "num_samples": 2000,
+    "train_val_split": 0.8
+  },
+  "reward_model": {
+    "architecture": "linear",
+    "input_dim": 768,
+    "encoder": "distilbert-base-uncased",
+    "training": {
+      "epochs": 50,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "loss": "pairwise_bradley_terry",
+      "optimizer": "adam"
+    },
+    "checkpoint": "models/reward_model.pth"
+  },
+  "rlhf_training": {
+    "base_model": "google/flan-t5-base",
+    "method": "dpo",
+    "methods_available": [
+      "dpo - Direct Preference Optimization (recommended, memory-efficient)",
+      "ppo - Proximal Policy Optimization (more stable, higher memory)"
+    ],
+    "dpo": {
+      "epochs": 3,
+      "learning_rate": 5e-6,
+      "batch_size": 2,
+      "beta": 0.5,
+      "optimizer": "adamw",
+      "scheduler": "cosine"
+    },
+    "ppo": {
+      "epochs": 2,
+      "learning_rate": 1e-5,
+      "batch_size": 4,
+      "ppo_epochs": 3,
+      "kl_penalty": "kl",
+      "init_kl_coef": 0.2,
+      "use_score_scaling": true,
+      "use_score_norm": true,
+      "whiten_rewards": true
+    },
+    "output_models": {
+      "dpo": "models/dpo_model",
+      "ppo": "models/rlhf_model"
+    }
+  },
+  "inference": {
+    "app_type": "streamlit",
+    "app_file": "app.py",
+    "models_to_compare": [
+      "google/flan-t5-base (original)",
+      "models/dpo_model (DPO-fine-tuned)",
+      "models/rlhf_model (PPO-fine-tuned)"
+    ],
+    "generation_config": {
+      "max_length": 120,
+      "min_length": 30,
+      "num_beams": 3,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "no_repeat_ngram_size": 2
+    }
+  },
+  "evaluation": {
+    "metrics": [
+      "preference_accuracy (reward model accuracy on validation set)",
+      "kl_divergence (divergence from original model)",
+      "response_quality (heuristic scoring)"
+    ],
+    "comparison_script": "evaluation/rank_responses.py"
+  },
+  "hardware": {
+    "device": "auto (cuda/mps/cpu)",
+    "recommended_gpu_vram": "8GB minimum",
+    "notes": "DPO is more memory-efficient than PPO. Can run on CPU but will be slow."
+  }
+}

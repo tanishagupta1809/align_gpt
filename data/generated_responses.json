@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "What is artificial intelligence?",
+    "responses": [
+      "Artificial intelligence (AI) is a technology that uses artificial intelligence to predict the future of the world around us, allowing us to make informed decisions about our future.",
+      "Artificial intelligence (AI) is a technology that uses artificial intelligence to predict the future of the world around us, allowing us to make informed decisions.",
+      "Artificial intelligence (AI) is a technology that uses artificial intelligence to predict the future of the world around us, allowing us to make smarter decisions."
+    ]
+  },
+  {
+    "prompt": "Explain machine learning",
+    "responses": [
+      "Machine learning is a type of computer science that uses machine learning algorithms to learn algorithms that can be applied to many different kinds of data, such as images, videos, and other data.",
+      "Machine learning is a type of computer science that uses machine learning algorithms to learn algorithms that can be applied to many different kinds of data, such as computer vision, speech recognition, and computer graphics.",
+      "Machine learning is a type of computer science that uses machine learning algorithms to learn algorithms that can be applied to many different kinds of data, such as computer vision."
+    ]
+  },
+  {
+    "prompt": "What is deep learning?",
+    "responses": [
+      "Deep learning is a type of computer science that uses machine learning to learn how to read, write, and understand information in order to make informed decisions.",
+      "Deep learning is a type of computer science that uses machine learning to learn how to read, write, and understand information in order to understand it.",
+      "Deep learning is a type of computer science that uses machine learning to learn how to read, write, and understand information in order to understand it better."
+    ]
+  },
+  {
+    "prompt": "What is generative AI?",
+    "responses": [
+      "Artificial intelligence (AI) is a type of artificial intelligence that can be programmed to perform tasks that are not normally done by human beings.",
+      "Artificial intelligence (AI) is a type of artificial intelligence that can be programmed to perform tasks that are not normally done by human beings",
+      "Artificial intelligence (AI) is a type of artificial intelligence that can be programmed to perform tasks that are not normally done by human beings, such as generating neural networks."
+    ]
+  },
+  {
+    "prompt": "Explain neural networks",
+    "responses": [
+      "neural networks are a type of neural network that consists of neurons that are connected to each other. Neural networks can be referred to as neural circuits.",
+      "neural networks are a type of neural network that consists of neurons that are connected to each other. Neural networks can be described as:",
+      "neural networks are a type of neural network that consists of neurons that are connected to each other. Neural networks can be referred to as:"
+    ]
+  },
+  {
+    "prompt": "What is data mining?",
+    "responses": [
+      "Data mining is a process of collecting and analyzing large amounts of data from various sources, such as databases and databases, and then utilizing that data to improve the quality of the information.",
+      "Data mining is a process of collecting and analyzing large amounts of data from various sources, such as databases, databases and social networking sites.",
+      "Data mining is a process of collecting and analyzing large amounts of data from various sources, such as databases and databases, and then utilizing that data to improve the quality of the data."
+    ]
+  },
+  {
+    "prompt": "What is reinforcement learning?",
+    "responses": [
+      "Reinforcement learning (RL) is a type of machine learning that uses reinforcement learning to learn new skills and improve performance in an environment.",
+      "Reinforcement learning (RL) is a type of machine learning that uses reinforcement learning to learn new skills and improve performance in learning algorithms.",
+      "Reinforcement learning (RL) is a type of machine learning that uses reinforcement learning to learn new skills and improve performance in an algorithm."
+    ]
+  },
+  {
+    "prompt": "Explain supervised vs unsupervised learning",
+    "responses": [
+      "Unsupervised learning is a type of learning that is not supervised or controlled by the teacher. It is the process of determining whether or not an individual learns at the same rate as others.",
+      "Unsupervised learning is a type of learning that is not supervised or controlled by the teacher. It is the process of determining whether or not an individual learns at the same time as others.",
+      "Unsupervised learning is a type of learning that is not supervised or controlled by the teacher. It is the process of determining whether or not something is being learned."
+    ]
+  },
+  {
+    "prompt": "What is overfitting?",
+    "responses": [
+      "a person's body mass index (BMI) or body fat percentage (fat/sugar/carbohydrate ratio)",
+      "a person's body mass index (BMI) or body fat percentage (fat/sugar/carbohydrate/protein ratio)",
+      "a person's body mass index (BMI) or body fat percentage (fat/sugar/odds ratio)"
+    ]
+  },
+  {
+    "prompt": "Explain classification in ML",
+    "responses": [
+      "ML is a classification system that identifies and categorizes grammatical, lexicographic, and morphological information.",
+      "ML is a classification system that identifies and categorizes grammatical, lexicographic, and grammatological information.",
+      "ML is a classification system that identifies and categorizes grammatical, lexicographic, and linguistic information."
+    ]
+  },
+  {
+    "prompt": "What is clustering?",
+    "responses": [
+      "Clustering is the process of arranging a group of organisms together to make them appear to be in the same place. The process is called clustering.",
+      "Clustering is the process of arranging a group of organisms together to make them appear to be in the same place. The process is called clustering, and is referred to as \"grouping\".",
+      "Clustering is the process of arranging a group of organisms together to make them appear to be in the same place. The process is called clustering, and is referred to as \"grouping\" in science."
+    ]
+  },
+  {
+    "prompt": "What is NLP?",
+    "responses": [
+      "Non-linear programming Language (NLP) is a programming language that is used to program computer programs, such as computer games, software, and hardware.",
+      "Non-linear programming Language (NLP) is a programming language that is used to program computer programs, such as computers, to perform mathematical operations.",
+      "Non-linear programming Language (NLP) is a programming language that is used to program computer programs, such as computer games, software, and programs."
+    ]
+  },
+  {
+    "prompt": "What is ChatGPT?",
+    "responses": [
+      "a mobile phone service provider in the United States that allows users to connect their mobile phones to the Internet via the ChatGPT mobile app.",
+      "a mobile phone service provider in the United States that allows users to connect their mobile phones to the Internet via the ChatGPT app on their smartphone.",
+      "a mobile phone service provider in the United States that allows users to connect their mobile phones to the Internet via the ChatGPT app on their phone."
+    ]
+  },
+  {
+    "prompt": "Explain transformers in AI",
+    "responses": [
+      "AI is a computer program that manipulates information in the form of speech, image, or speech. It is used to communicate with other computers, such as the human body.",
+      "AI is a computer program that manipulates information in the form of speech, image, or speech. It is used to communicate with other computers, such as the human eye.",
+      "AI is a computer program that manipulates information in the form of speech, image, or speech. It is used to communicate with other computers, such as computers."
+    ]
+  },
+  {
+    "prompt": "What is big data?",
+    "responses": [
+      "big data is a collection of large amounts of data that can be analyzed and used to make better decisions about the future of the world.",
+      "big data is a collection of large amounts of data that can be aggregated and analyzed to make better decisions about the future of the world.",
+      "big data is a collection of large amounts of data that can be analyzed and used to make better decisions about the future of the economy."
+    ]
+  },
+  {
+    "prompt": "Explain decision trees",
+    "responses": [
+      "A decision tree is a tree that consists of two or more decimal places. The first place refers to the number of decimals in the tree, while the second place relates to how much time it takes to complete the decision. Decision trees are often referred to as decision trees.",
+      "A decision tree is a tree that consists of two or more decimal places. The first place refers to the number of decimals in the tree, while the second place relates to how much time it takes to complete the decision. Decision trees are often referred to as decision trees because of their complexity.",
+      "A decision tree is a tree that consists of two or more decimal places. The first place refers to the number of decimals in the tree, while the second place relates to how much time it takes to complete the decision."
+    ]
+  },
+  {
+    "prompt": "What is regression?",
+    "responses": [
+      "a process of reversing changes in an object's behavior or state of being. \"Regression\" refers to the change in the behavior of the object or the process in which it changes.",
+      "a process of reversing changes in an object's behavior or state of being. \"Regression\" refers to the process by which the object changes its behavior.",
+      "a process of reversing changes in an object's behavior or state of being. \"Regression\" refers to the change in the behavior of the object."
+    ]
+  },
+  {
+    "prompt": "What is feature selection?",
+    "responses": [
+      "feature selection refers to the selection of features in a computer program or software that is intended to be used in conjunction with other features of the computer.",
+      "feature selection refers to the selection of features in a computer program or software that is intended to be used in conjunction with other features of the program.",
+      "feature selection refers to the selection of features in a computer program or software that is intended to be used in conjunction with other features of the computer system."
+    ]
+  },
+  {
+    "prompt": "Explain PCA",
+    "responses": [
+      "PCA is a term used in the United States to refer to the American Civil Aviation Administration (ADAA) as the government agency responsible for enforcing the Federal Aviation Act (FAA).",
+      "PCA is a term used in the United States to refer to the American Civil Aviation Administration (ADAA) as the government agency responsible for enforcing the Federal Aviation Act (FAA), which regulates the conduct of commercial aircraft.",
+      "PCA is a term used in the United States to refer to the American Civil Aviation Administration (ADAA) as the government agency responsible for enforcing the civil aviation industry."
+    ]
+  },
+  {
+    "prompt": "What is data preprocessing?",
+    "responses": [
+      "Data preprocessing is the process of preparing data for a computer program to process the data that is stored in the computer's memory.",
+      "Data preprocessing is the process of preparing data for a computer program to process the data that is stored in the computer's hard drive.",
+      "Data preprocessing is the process of preparing data for a computer program to process the data that is stored in the computer's hard disk."
+    ]
+  },
+  {
+    "prompt": "What is bias in AI?",
+    "responses": [
+      "A bias in a computer's ability to make decisions based on their own biases and assumptions, rather than on the bias of others.",
+      "A bias in a computer's ability to make decisions based on their own biases and assumptions, rather than on the assumptions of others.",
+      "A bias in a computer's ability to make decisions based on their own biases and assumptions, rather than on others' bias."
+    ]
+  },
+  {
+    "prompt": "Explain evaluation metrics",
+    "responses": [
+      "Evaluation metrics are a measure of the quality of an organization's product or service. Examples of evaluation metrics include customer satisfaction, revenue, and sales.",
+      "Evaluation metrics are a measure of the quality of an organization's product or service. Examples of evaluation metrics include customer satisfaction, customer loyalty, and customer retention.",
+      "Evaluation metrics are a measure of the quality of an organization's product or service. Examples of evaluation metrics include customer satisfaction, revenue, and cost."
+    ]
+  },
+  {
+    "prompt": "What is accuracy in ML?",
+    "responses": [
+      "accuracy in ML is a measure of the degree of accuracy achieved by an algorithm in order to measure the accuracy of an underlying algorithm.",
+      "accuracy in ML is a measure of the degree of accuracy achieved by an algorithm in order to measure the accuracy of an underlying algorithm or algorithm.",
+      "accuracy in ML is a measure of the degree of accuracy achieved by an algorithm in order to measure the accuracy of an underlying algorithm or software."
+    ]
+  },
+  {
+    "prompt": "What is precision and recall?",
+    "responses": [
+      "precision and recall is a term used to refer to the process of determining an object's ability to perform an action, such as rescheduling the object.",
+      "precision and recall is a term used to refer to the process of determining an object's ability to perform an action, such as rescheduling.",
+      "precision and recall is a term used to refer to the process of determining an object's ability to perform an action, such as rescheduling the object to be recalled."
+    ]
+  },
+  {
+    "prompt": "Explain F1 score",
+    "responses": [
+      "The F1 score is the total number of points scored in a Formula 1 race. The score can be calculated by subtracting the points from the overall score.",
+      "The F1 score is the total number of points scored in a Formula 1 race. The score can be calculated by subtracting points from the overall score.",
+      "The F1 score is the total number of points scored in a Formula 1 race. The score can be calculated by subtracting the points from the final score."
+    ]
+  },
+  {
+    "prompt": "What is ROC curve?",
+    "responses": [
+      "ROC curve is a radial curve that curves at the center of the Earth's orbit around the Sun and the Moon.",
+      "ROC curve is a radial curve that curves at the center of the Earth's orbit around the Sun and the Moon, which is also known as an ellipse.",
+      "ROC curve is a radial curve that curves at the center of the Earth's orbit around the Sun and the Moon, which is the axis of rotation."
+    ]
+  },
+  {
+    "prompt": "What is cross-validation?",
+    "responses": [
+      "cross-validation is a method of evaluating the validity of an existing model by comparing it to another model that has already been validated.",
+      "cross-validation is a method of evaluating the validity of an existing model by comparing it to another model that has been validated.",
+      "cross-validation is a method of evaluating the validity of an existing model by comparing it to the model of the previous model."
+    ]
+  },
+  {
+    "prompt": "Explain data cleaning",
+    "responses": [
+      "Data cleansing is the process of removing data from a computer's hard drive. Data cleaning can be done in many ways, but data cleaning is not the only way to remove data.",
+      "Data cleansing is the process of removing data from a computer's hard drive. Data cleaning can be done in many ways, but data cleaning is not the only method of data cleansing.",
+      "Data cleansing is the process of removing data from a computer's hard drive. Data cleaning can be done in many ways, but data cleaning is not the only way to clean your computer."
+    ]
+  },
+  {
+    "prompt": "What is AI ethics?",
+    "responses": [
+      "Ethics is a concept that focuses on the ethical aspects of an individual's life. AI ethics refers to the way in which people behave in the world.",
+      "Ethics is a concept that focuses on the ethical aspects of an individual's life. AI ethics refers to the way in which people think about the world.",
+      "Ethics is a concept that focuses on the ethical aspects of an individual's life. AI ethics refers to the ethics of the individual."
+    ]
+  },
+  {
+    "prompt": "Applications of AI",
+    "responses": [
+      "can be applied to a wide variety of areas of science, technology, engineering, and mathematics, as well as to the humanities and social sciences.",
+      "can be applied to a wide variety of areas of science, technology, engineering, and math, as well as to the humanities and social sciences.",
+      "can be applied to a wide variety of areas of science, technology, engineering, and mathematics, as well as to the humanities and social sciences"
+    ]
+  }
+]
